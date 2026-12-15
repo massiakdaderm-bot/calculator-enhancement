@@ -1,84 +1,22 @@
-🧮 Simple Calculator – Improved C Project
+🔧 Original Project & My Modifications
 
-A beginner-friendly calculator developed in C Programming Language as a personal improvement of an existing open-source project.
+This project is based on an existing open-source project originally developed by "deepakrakshit" (https://github.com/deepakrakshit).
 
-This version introduces additional mathematical operations, input validation, and an operation history system.
+🔗 Original Repository: https://github.com/deepakrakshit/simple-calculator
 
-🚀 Features
+I started by exploring and studying the original source code. After understanding its structure and functionality, I created my own independent repository and developed an improved version.
 
-The calculator provides the following functionalities:
+✨ What I Changed and Added
 
-- ➕ Addition
-- ➖ Subtraction
-- ✖️ Multiplication
-- ➗ Division with zero protection
-- "%" Modulus operation
-- 🔢 Power calculation
-- √ Square root
-- ! Factorial calculation (up to 20)
-- 🔍 Even / Odd number detection
-- 📜 Operation history (stores the last 50 operations)
-- 🛡️ Basic input validation and error handling
+Compared to the original project, my version includes:
 
-🛠️ Technologies Used
+- 🐛 Bug Fixes: Improved handling of invalid user input to prevent the calculator from getting stuck in an endless loop.
+- 🛡️ Input Validation: Added checks for invalid integer and decimal inputs.
+- 📜 New Feature: Implemented a calculation history system that stores up to 50 previous operations.
+- ⚙️ Improvements: Enhanced error handling for mathematical operations, including division by zero and invalid square roots.
 
-- C Programming Language
-- Standard C Libraries:
-  - "stdio.h"
-  - "stdlib.h"
-  - "math.h"
-  - "string.h"
+🎯 My Contribution
 
-💻 How to Compile and Run
+My goal was not simply to copy the original project, but to understand how it works, identify problems, improve the existing code, and extend its functionality.
 
-Using GCC:
-
-gcc calculator.c -o calculator -lm
-
-Run the program:
-
-./calculator
-
-On Windows:
-
-calculator.exe
-
-📂 Project Structure
-
-simple-calculator/
-│
-├── calculator.c
-├── README.md
-└── LICENSE
-
-🔄 Project Development
-
-This repository is a personal fork and an improved version of an existing open-source calculator project.
-
-The original project was used as a starting point. I then worked on extending its functionality and improving its implementation as part of my learning journey in C programming.
-
-The main goal was to understand existing source code, identify areas for improvement, and implement additional features.
-
-🎯 Learning Objectives
-
-Through this project, I practiced:
-
-- Functions and modular programming.
-- Loops and conditional statements.
-- Arrays and strings.
-- Input validation.
-- Mathematical operations.
-- Basic error handling.
-- GitHub and open-source project collaboration.
-
-👨‍💻 Author
-
-Developed and improved as a personal programming project.
-
-Language: C
-Project Type: Educational / Open Source
-Status: Improved Version 🚀
-
----
-
-⭐ Thank you for checking out this project!
+I created this independent version as my own contribution to learning C programming and understanding the process of improving open-source software.
